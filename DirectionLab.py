@@ -47,7 +47,7 @@ class Graph_Structure:
         plt.title(title)
         plt.tight_layout()
         plt.show()
-        plt.close()  # ✅ ป้องกันปัญหา '_AxesStack' object is not callable
+        plt.close()
 
     def bfs(self, start):
         print("\n--- Breadth-First Search (BFS) ---")
@@ -83,8 +83,6 @@ class Graph_Structure:
         print("\nVisited order:", visited)
         self.plot_graph(highlight_nodes=visited, title="DFS Traversal")
 
-
-# ส่วนหลักในการทดสอบโปรแกรม
 if __name__ == "__main__":
     g = Graph_Structure()
     g.add_edge('A', 'B')
@@ -98,3 +96,4 @@ if __name__ == "__main__":
 
     g.bfs('A')
     g.dfs('A')
+
